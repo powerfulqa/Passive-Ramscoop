@@ -35,8 +35,9 @@ Ever wished your fleet could collect fuel and supplies whilst travelling through
 - **Limits**: Fuel collection stops at 20% of tank capacity, supplies at 20% of cargo space
 
 ### Requirements
-- **LunaLib** (required for in-game settings menu)
+- **LunaLib 2.1.0+** (required for in-game settings menu)
 - **Starsector 0.98.5a-RC8**
+- Still on Starsector 0.98a? Use Ramscoop 0.8.2 (Old Files) with LunaLib 2.0.4. LunaLib 2.1.0 crashes on 0.98a.
 
 ### Perfect For Players Who Want
 - Less micromanagement of fuel and supplies

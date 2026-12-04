@@ -75,7 +75,8 @@ Press **F3** (or **Shift+F2**) in-game and open **Ramscoop**:
 
 ## Compatibility
 - Starsector 0.98.5a-RC8
-- LunaLib 2.0.4+ (required)
+- LunaLib 2.1.0+ (required)
+- Still on Starsector 0.98a? Use Ramscoop 0.8.2 with LunaLib 2.0.4. LunaLib 2.1.0 crashes on 0.98a.
 - Version Checker and TriOS supported
 - No known mod conflicts
 
